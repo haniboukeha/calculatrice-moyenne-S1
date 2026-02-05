@@ -1,0 +1,16 @@
+/* Simple layout styles for the page component */
+.container { max-width:1100px; margin:0 auto; padding:0 16px; }
+.page { display:flex; flex-direction:column; min-height:100vh; font-family:Inter,Segoe UI,Arial,sans-serif; color:#222; background:#fafafa; }
+.site-header { background:#0b5cff; color:#fff; padding:16px 0; }
+.site-title { margin:0; font-size:1.25rem; }
+.site-nav { margin-top:8px; }
+.site-nav a { color:#fff; margin-right:12px; text-decoration:none; font-weight:600; }
+.site-main { display:flex; gap:16px; flex:1; padding:24px 0; }
+.sidebar { width:240px; background:#fff; padding:12px; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+.content { flex:1; background:#fff; padding:20px; border-radius:8px; box-shadow:0 1px 3px rgba(0,0,0,0.06); }
+.site-footer { background:#f3f4f6; padding:12px 0; text-align:center; }
+
+@media (max-width:800px) {
+  .site-main { flex-direction:column; }
+  .sidebar { width:100%; }
+}
