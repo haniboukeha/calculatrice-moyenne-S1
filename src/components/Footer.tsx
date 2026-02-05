@@ -1,5 +1,3 @@
-import React from 'react';
-
 export default function Footer() {
   return (
     <footer className="mt-12 border-t border-white/10 pt-6 text-center text-sm text-purple-200">
