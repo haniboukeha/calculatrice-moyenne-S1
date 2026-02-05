@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { BRANCHES, type BranchId, type SpecialtyId } from '../config/modules';
 import GradeCalculator from './GradeCalculator';
+import Footer from './Footer';
 
 /**
  * Page d'accueil pour choisir la branche et la spécialité
@@ -219,6 +220,7 @@ export default function HomePage() {
           </div>
         )}
       </div>
+      <Footer />
     </div>
   );
 }
