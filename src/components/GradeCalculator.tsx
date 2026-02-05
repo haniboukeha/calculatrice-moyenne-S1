@@ -434,7 +434,7 @@ function ModuleInput({
                 htmlFor={`${module.id}-examen`} 
                 className="block text-xs font-semibold text-purple-200 mb-2 uppercase tracking-wider"
               >
-                Examen (50%)
+                Examen (60%)
               </label>
               <div className="relative">
                 <input
@@ -458,7 +458,7 @@ function ModuleInput({
                 htmlFor={`${module.id}-td`} 
                 className="block text-xs font-semibold text-pink-200 mb-2 uppercase tracking-wider"
               >
-                TD (30%)
+                TD (20%)
               </label>
               <div className="relative">
                 <input
