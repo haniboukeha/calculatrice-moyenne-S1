@@ -75,7 +75,7 @@ export const SEMESTER_1_INFO_ING: Semester = {
     {
       id: 'ANALYSE_1',
       name: 'Analyse Mathématique 1',
-      coefficient: 4,
+      coefficient: 3,
     },
     {
       id: 'ALGEBRE_1',
@@ -85,17 +85,17 @@ export const SEMESTER_1_INFO_ING: Semester = {
     {
       id: 'ALGO1',
       name: 'Algorithmique & Programmation 1 (ALGO1)',
-      coefficient: 4,
+      coefficient: 5,
     },
     {
       id: 'ARCHI_ING',
       name: 'Structure des Machines / Architecture',
-      coefficient: 2,
+      coefficient: 4,
     },
     {
       id: 'ISE',
       name: 'Introduction aux Systèmes d\'Exploitation (ISE)',
-      coefficient: 2,
+      coefficient: 3,
     },
     {
       id: 'TCE',
@@ -103,6 +103,12 @@ export const SEMESTER_1_INFO_ING: Semester = {
       coefficient: 1,
       evaluationType: 'note_directe',
     },
+    {
+      id: 'EF',
+      name: 'Electronique Fondamentale (EF)',
+      coefficient: 1,
+      evaluationType: 'note_directe',
+    }
   ],
 };
 
@@ -171,13 +177,13 @@ export const SEMESTER_1_ST_LMD: Semester = {
     {
       id: 'TP_PHY_1',
       name: 'TP Phy 1',
-      coefficient: 2,
+      coefficient: 1,
       evaluationType: 'note_directe',
     },
     {
       id: 'TP_CHIMIE_1',
       name: 'TP Chimie 1',
-      coefficient: 2,
+      coefficient: 1,
       evaluationType: 'note_directe',
     },
     {
@@ -188,7 +194,7 @@ export const SEMESTER_1_ST_LMD: Semester = {
     },
     {
       id: 'METIERS_ST',
-      name: 'Les métiers de ST',
+      name: 'Les métiers en ST',
       coefficient: 1,
       evaluationType: 'note_directe',
     },
@@ -203,27 +209,21 @@ export const SEMESTER_1_ST_LMD: Semester = {
       coefficient: 3,
     },
     {
-      id: 'STRUCT_MATIERE',
-      name: 'Structure de la matière',
+      id: 'analyse_1_st',
+      name: 'Analyse 1',
       coefficient: 3,
     },
     {
-      id: 'LANGUE_ANGLAISE',
-      name: 'Langue anglaise',
+      id: 'dimension_ethique_st',
+      name: 'Dimension éthique',
       coefficient: 1,
       evaluationType: 'note_directe',
     },
     {
-      id: 'METHODOLOGIE',
-      name: 'Méthodologie',
-      coefficient: 1,
-      evaluationType: 'note_directe',
-    },
-    {
-      id: 'LE_ST',
-      name: 'LE',
-      coefficient: 1,
-      evaluationType: 'note_directe',
+      id: 'Algebre_1_st',
+      name: 'Algèbre 1',
+      coefficient: 2,
+      evaluationType: 'td_examen',
     },
   ],
 };
@@ -302,7 +302,7 @@ export function calculateModuleAverage(
 
     // Formule pour TD + Examen + TP (à ajuster selon les besoins)
     // Exemple: Examen * 0.5 + TD * 0.3 + TP * 0.2
-    return examen * 0.5 + td * 0.3 + tp * 0.2;
+    return examen * 0.6 + td * 0.2 + tp * 0.2;
   }
 
   // Par défaut: TD + Examen
